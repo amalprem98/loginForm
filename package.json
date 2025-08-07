@@ -1,0 +1,15 @@
+{
+  "name": "login-app",
+  "version": "1.0.0",
+  "description": "Full-stack login application with React, NestJS, and PostgreSQL",
+  "scripts": {
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:frontend": "cd frontend && npm start",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["react", "nestjs", "postgresql", "authentication"],
+  "author": "",
+  "license": "MIT"
+}
